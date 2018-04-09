@@ -19,3 +19,4 @@ build
 /artifacts-dev
 /ledger/docker-compose.yaml
 .storage
+config.bat

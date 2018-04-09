@@ -1,6 +1,6 @@
 {
   "name": "fabric-rest",
-  "version": "0.11.0",
+  "version": "0.12.0",
   "description": "API server for Hyperledger Fabric 1.0",
   "main": "app/index.js",
   "keywords": [
@@ -13,10 +13,10 @@
     "npm": ">=3.10.10"
   },
   "scripts": {
-    "start": "node $NODE_DEBUG_OPTION index",
-    "dev"   :"CONFIG_FILE=\"../artifacts-dev/network-config.json\" npm -s start",
-    "preset":"CONFIG_FILE=\"../artifacts-preset/network-config-local.json\" npm -s start",
-    "test":"mocha"
+    "start": "node init && node $NODE_DEBUG_OPTION index",
+    "dev": "node init && CONFIG_FILE=\"../artifacts-dev/network-config.json\" npm -s start",
+    "preset": "CONFIG_FILE=\"../artifacts-preset/network-config-local.json\" npm -s start",
+    "test": "mocha"
   },
   "license": "Apache-2.0",
   "dependencies": {
