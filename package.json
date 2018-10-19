@@ -14,7 +14,7 @@
   },
   "repository": "https://github.com/Altoros/fabric-rest",
   "scripts": {
-    "start": "node $NODE_DEBUG_OPTION index",
+    "start": "node init && node $NODE_DEBUG_OPTION index",
     "test": "export CONFIG_FILE=test/resources/network-config.json && mocha",
     "lint": "eslint ."
   },
